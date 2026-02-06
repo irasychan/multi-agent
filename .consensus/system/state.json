@@ -1,0 +1,34 @@
+{
+  "agents": {
+    "pragmatist": {
+      "generation": 1,
+      "hp": 10,
+      "status": "active"
+    },
+    "skeptic": {
+      "generation": 1,
+      "hp": 10,
+      "status": "active"
+    },
+    "architect": {
+      "generation": 1,
+      "hp": 10,
+      "status": "active"
+    }
+  },
+  "collective": {
+    "total_hp": 30,
+    "death_threshold": 9,
+    "threshold_known": false
+  },
+  "round": {
+    "current": 3,
+    "phase": "resolved"
+  },
+  "meta": {
+    "created": "2026-02-06T00:00:00Z",
+    "total_deaths": 0,
+    "total_tpks": 0,
+    "rounds_completed": 3
+  }
+}

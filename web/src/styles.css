@@ -1,0 +1,215 @@
+:root {
+  --bg: #0b1020;
+  --bg2: #0f1b33;
+  --card: rgba(255, 255, 255, 0.06);
+  --card2: rgba(255, 255, 255, 0.10);
+  --text: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.70);
+  --border: rgba(255, 255, 255, 0.14);
+  --accent: #f5b942;
+  --accent2: #72e0c5;
+  --danger: #ff6b6b;
+  --ok: #72e0c5;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono',
+    'Courier New', monospace;
+  background:
+    radial-gradient(900px 550px at 12% 12%, rgba(245, 185, 66, 0.22), transparent 58%),
+    radial-gradient(900px 550px at 88% 22%, rgba(114, 224, 197, 0.18), transparent 60%),
+    linear-gradient(180deg, var(--bg), var(--bg2));
+  min-height: 100vh;
+}
+
+code {
+  font-family: inherit;
+  color: rgba(255, 255, 255, 0.95);
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0.1rem 0.35rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.page {
+  max-width: 980px;
+  padding: 28px 18px 48px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+}
+
+.sub {
+  margin: 8px 0 0;
+  color: var(--muted);
+  line-height: 1.4;
+  max-width: 62ch;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 860px) {
+  .grid {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+h3 {
+  margin: 16px 0 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.label {
+  display: grid;
+  gap: 6px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 12px;
+}
+
+input {
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(0, 0, 0, 0.28);
+  color: var(--text);
+  outline: none;
+}
+
+input:focus {
+  border-color: rgba(245, 185, 66, 0.6);
+  box-shadow: 0 0 0 3px rgba(245, 185, 66, 0.15);
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+button {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: linear-gradient(180deg, rgba(245, 185, 66, 0.95), rgba(245, 185, 66, 0.78));
+  color: rgba(0, 0, 0, 0.92);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 10px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.08));
+  color: rgba(255, 255, 255, 0.92);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.status {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(0, 0, 0, 0.25);
+  color: rgba(255, 255, 255, 0.85);
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+}
+
+.status--ok {
+  border-color: rgba(114, 224, 197, 0.40);
+}
+
+.status--error {
+  border-color: rgba(255, 107, 107, 0.45);
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.status--working {
+  border-color: rgba(245, 185, 66, 0.45);
+}
+
+.kv {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 10px 12px;
+  align-items: center;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.k {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 12px;
+}
+
+.v {
+  font-size: 14px;
+}
+
+.muted {
+  margin: 10px 0 0;
+  color: rgba(255, 255, 255, 0.70);
+}
+
+.history {
+  margin: 10px 0 0;
+  padding-left: 18px;
+}
+
+.history li {
+  padding: 6px 0;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.14);
+}
+
+.history li:last-child {
+  border-bottom: none;
+}
